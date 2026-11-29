@@ -8,6 +8,18 @@ const orderAreas = [
   { value: "بهارستان", key: "baharestan" },
   { value: "صباشهر", key: "sabashahr" },
   { value: "اسدآباد", key: "asadabad" },
+  { value: "گلستان", key: "golestan" },
+  { value: "صالحیه", key: "salehieh" },
+  { value: "سلطان آباد", key: "soltanAbad" },
+  { value: "شاهدشهر", key: "shahedShahr" },
+  { value: "باغ مهندس", key: "baghMohandes" },
+  { value: "قلعه میر", key: "ghaleMir" },
+  { value: "وهن آباد", key: "vahnAbad" },
+  { value: "شترخار", key: "shotorKhar" },
+  { value: "پیغمبر", key: "peyghambar" },
+  { value: "یقه", key: "yagheh" },
+  { value: "حصارک", key: "hasarak" },
+  { value: "الهیه", key: "elahieh" },
 ];
 
 export default orderAreas;

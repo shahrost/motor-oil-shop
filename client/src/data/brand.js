@@ -29,8 +29,8 @@ const brand = {
   heroTitleEn: "Engine Oil & Filter Supply",
   heroSubtitle: "برای لوازم یدکی‌ها و اتوسرویس‌ها — پرداخت نقدی و چکی",
   heroSubtitleEn: "For auto parts stores and service shops — cash and cheque payment",
-  deliveryArea: "پرند - رباط‌کریم - الارد - فردوسیه - نصیرشهر - نسیم‌شهر - کهنز - جاده آدران و اطراف",
-  deliveryAreaEn: "Parand - Robat Karim - Alard - Ferdowsieh - Nasirshahr - Nasimshahr - Kahnez - Adran Road and nearby",
+  deliveryArea: "پرند - رباط‌کریم - الارد - فردوسیه - نصیرشهر - نسیم‌شهر - کهنز - گلستان - صالحیه - بهارستان - سلطان آباد - صابشهر - شاهدشهر - باغ مهندس - قلعه میر - وهن آباد - شترخار - پیغمبر - یقه - اسدآباد - حصارک - الهیه - جاده آدران و اطراف",
+  deliveryAreaEn: "Parand - Robat Karim - Alard - Ferdowsieh - Nasirshahr - Nasimshahr - Kahnez - Golestan - Salehieh - Baharestan - Soltan Abad - Sabashahr - Shahedshahr - Bagh Mohandes - Ghale Mir - Vahn Abad - Shotor Khar - Peyghambar - Yagheh - Asadabad - Hasarak - Elahieh - Adran Road and nearby",
 
   // شرایط پرداخت چکی (صفحه‌ی درباره ما، زیر «چکی»)؛ تا خالیه جمله‌ی «شرایط: …» نمایش داده نمی‌شه
   checkTerms: "",
