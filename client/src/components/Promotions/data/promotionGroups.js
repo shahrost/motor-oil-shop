@@ -1,3 +1,6 @@
+import behtamBundle1 from "../../../assets/bundles/behtam-basket-20261126-1.webp";
+import behtamBundle2 from "../../../assets/bundles/behtam-basket-20261126-2.webp";
+import behtamBundle3 from "../../../assets/bundles/behtam-basket-20261126-3.webp";
 import antifreezePlan from "../../../assets/bundles/petrolex-antifreeze-1kg-plan.webp";
 import brakePlan from "../../../assets/bundles/seman-brake-plan.webp";
 import aidlubePlan from "../../../assets/bundles/aidlube-sales-plan.webp";
@@ -26,6 +29,11 @@ export const PROMOTION_GROUPS = [
     ],
   },
   { id: "lookini", brands: ["لوکینی"], images: [] },
+  { id: "behtam", brands: ["بهتام"], images: [
+    { src: behtamBundle1, width: 1419, height: 711, alt: "جدول سبد ترکیبی اول بهتام" },
+    { src: behtamBundle2, width: 1419, height: 714, alt: "جدول سبد ترکیبی دوم بهتام" },
+    { src: behtamBundle3, width: 1419, height: 714, alt: "جدول سبد ترکیبی سوم بهتام" },
+  ] },
   {
     id: "aidlube",
     brands: ["ایدلوب"],

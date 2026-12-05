@@ -1,4 +1,5 @@
 import { useContext } from "react";
+import { Link } from "react-router-dom";
 
 import LanguageContext from "../../context/LanguageContext";
 import SelectedVehicleContext from "../../context/SelectedVehicleContext";
@@ -74,6 +75,12 @@ function ProductCard({ product, defaultOrderType }) {
           {t("common.promotion.paymentTerms")} · {t("common.promotion.every")} {product.promotion.buyQtyCheck}{" "}
           {t("common.orderUnit.carton")}، {product.promotion.giftQtyCheck} {t("common.orderUnit.carton")} {t("common.promotion.gift")}
         </p>
+      )}
+
+      {product.brand === "بهتام" && (
+        <Link to="/promotions?group=behtam" className="mt-1 rounded-lg bg-amber-50 px-2 py-1 text-center text-xs font-bold text-amber-800 hover:underline">
+          {language === "fa" ? "سبد بهتام" : "Behtam bundle"}
+        </Link>
       )}
 
       <CompatibleVehicles product={product} limit={3} compact className="mt-1" />
