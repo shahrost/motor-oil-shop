@@ -95,17 +95,17 @@ const brands = [
   {
     name: "کاسترول",
     nameEn: "Castrol",
-    image: getBrandPlaceholder("کاسترول"),
+    image: brandImages.castrol,
   },
   {
     name: "فاین",
     nameEn: "Fine",
-    image: getBrandPlaceholder("فاین"),
+    image: brandImages.fine,
   },
   {
     name: "البرز",
     nameEn: "Alborz",
-    image: getBrandPlaceholder("البرز"),
+    image: brandImages.alborz,
   },
   {
     name: "امان",
@@ -125,12 +125,12 @@ const brands = [
   {
     name: "الف",
     nameEn: "Elf",
-    image: getBrandPlaceholder("الف"),
+    image: brandImages.elf,
   },
   {
     name: "تورن پلاس",
     nameEn: "Turn Plus",
-    image: getBrandPlaceholder("تورن پلاس"),
+    image: brandImages.turnplus,
   },
   {
     name: "کارمارکر",
@@ -145,22 +145,22 @@ const brands = [
   {
     name: "لیکومولی",
     nameEn: "Liqui Moly",
-    image: getBrandPlaceholder("لیکومولی"),
+    image: brandImages.liquimoly,
   },
   {
     name: "پترووان",
     nameEn: "Petro One",
-    image: getBrandPlaceholder("پترووان"),
+    image: brandImages.petro1,
   },
   {
     name: "یونیک",
     nameEn: "Uniqu",
-    image: getBrandPlaceholder("یونیک"),
+    image: brandImages.uniqu,
   },
   {
     name: "الیجیل",
     nameEn: "Elig",
-    image: getBrandPlaceholder("الیجیل"),
+    image: brandImages.elig,
   },
 ];
 

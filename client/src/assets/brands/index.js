@@ -15,6 +15,15 @@ import pars from "./pars.webp";
 import caspian from "./caspian.webp";
 import serkan from "./serkan.webp";
 import addinol from "./addinol.webp";
+import alborz from "./alborz.webp";
+import elig from "./elig.webp";
+import castrol from "./castrol.webp";
+import elf from "./elf.webp";
+import fine from "./fine.webp";
+import uniqu from "./uniqu.webp";
+import petro1 from "./petro1.webp";
+import liquimoly from "./liquimoly.webp";
+import turnplus from "./turnplus.webp";
 
 export {
   seman,
@@ -34,4 +43,13 @@ export {
   caspian,
   serkan,
   addinol,
+  alborz,
+  elig,
+  castrol,
+  elf,
+  fine,
+  uniqu,
+  petro1,
+  liquimoly,
+  turnplus,
 };
