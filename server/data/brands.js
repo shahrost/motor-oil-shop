@@ -17,6 +17,21 @@ const brands = [
   { name: "کاسپین", nameEn: "Caspian" },
   { name: "سرکان", nameEn: "Serkan" },
   { name: "ادینول", nameEn: "Addinol" },
+  { name: "کانادا", nameEn: "Canada" },
+  { name: "کاسترول", nameEn: "Castrol" },
+  { name: "فاین", nameEn: "Fine" },
+  { name: "البرز", nameEn: "Alborz" },
+  { name: "امان", nameEn: "Aman" },
+  { name: "آراز", nameEn: "Araz" },
+  { name: "بهرو", nameEn: "Behro" },
+  { name: "الف", nameEn: "Elf" },
+  { name: "تورن پلاس", nameEn: "Turn Plus" },
+  { name: "کارمارکر", nameEn: "Karmaker" },
+  { name: "خنک کن", nameEn: "Khonakkon" },
+  { name: "لیکومولی", nameEn: "Liqui Moly" },
+  { name: "پترووان", nameEn: "Petro One" },
+  { name: "یونیک", nameEn: "Uniqu" },
+  { name: "الیجیل", nameEn: "Elig" },
 ];
 
 module.exports = brands;
