@@ -110,7 +110,7 @@ const brands = [
   {
     name: "امان",
     nameEn: "Aman",
-    image: getBrandPlaceholder("امان"),
+    image: brandImages.aman,
   },
   {
     name: "آراز",

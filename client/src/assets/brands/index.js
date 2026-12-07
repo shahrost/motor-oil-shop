@@ -16,6 +16,7 @@ import caspian from "./caspian.webp";
 import serkan from "./serkan.webp";
 import addinol from "./addinol.webp";
 import alborz from "./alborz.webp";
+import aman from "./aman.webp";
 import elig from "./elig.webp";
 import castrol from "./castrol.webp";
 import elf from "./elf.webp";
@@ -44,6 +45,7 @@ export {
   serkan,
   addinol,
   alborz,
+  aman,
   elig,
   castrol,
   elf,

@@ -29,8 +29,15 @@ function getVehicleParts(vehicle, products) {
     filter: filters.filter((product) => !isOther(product)),
   };
 
-  VEHICLE_PARTS.filter((part) => part.slug).forEach((part) => {
-    const own = [...new Set(ofSlug(linked, part.slug))];
+  // «روغن گیربکس» (gearboxOil) از چند دسته‌ی منو ساخته می‌شود؛ بقیه تک‌دسته‌اند
+  VEHICLE_PARTS.filter((part) => part.slug || part.slugs).forEach((part) => {
+    const own = [
+      ...new Set(
+        part.slugs
+          ? part.slugs.flatMap((slug) => ofSlug(linked, slug))
+          : ofSlug(linked, part.slug),
+      ),
+    ];
     result[part.key] = own.length || part.specific ? own : ofSlug(active, part.slug);
   });
 
