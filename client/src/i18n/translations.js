@@ -102,6 +102,7 @@ const translations = {
       },
       promotion: {
         badge: "طرح فروش + هدیه",
+        planLink: "طرح فروش",
         paymentTerms: "نقدی و اعتباری ۱، ۲ و ۳ ماهه",
         below: "خرید زیر",
         every: "هر",
@@ -680,6 +681,7 @@ const translations = {
       },
       promotion: {
         badge: "Offer + free gift",
+        planLink: "Sales plan",
         paymentTerms: "Cash and 1, 2 or 3-month credit",
         below: "Orders under",
         every: "Every",

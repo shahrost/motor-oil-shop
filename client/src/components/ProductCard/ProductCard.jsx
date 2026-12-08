@@ -6,6 +6,7 @@ import SelectedVehicleContext from "../../context/SelectedVehicleContext";
 import usePurchaseOptions from "../../hooks/usePurchaseOptions";
 import { getProductNameLabel } from "../../utils/productNameLabel";
 import { hasActivePromotion } from "../../utils/promotionCalc";
+import getSupplierPlanImage from "../../utils/supplierPlanImage";
 import CompatibleVehicles from "../common/CompatibleVehicles";
 import DiscountBadge from "../common/DiscountBadge";
 import FavoriteButton from "../common/FavoriteButton";
@@ -27,6 +28,7 @@ function ProductCard({ product, defaultOrderType }) {
   const name = getProductNameLabel(product.name, language);
   const to = `/product/${product.id}`;
   const state = vehicle ? { vehicle } : undefined;
+  const supplierPlanImage = getSupplierPlanImage(product);
 
   return (
     <div
@@ -81,6 +83,12 @@ function ProductCard({ product, defaultOrderType }) {
         <Link to="/promotions?group=behtam" className="mt-1 rounded-lg bg-amber-50 px-2 py-1 text-center text-xs font-bold text-amber-800 hover:underline">
           {language === "fa" ? "سبد بهتام" : "Behtam bundle"}
         </Link>
+      )}
+
+      {supplierPlanImage && (
+        <a href={supplierPlanImage} target="_blank" rel="noopener" className="mt-1 rounded-lg bg-amber-50 px-2 py-1 text-center text-xs font-bold text-amber-800 hover:underline">
+          {t("common.promotion.planLink")}
+        </a>
       )}
 
       <CompatibleVehicles product={product} limit={3} compact className="mt-1" />

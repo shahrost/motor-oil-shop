@@ -1,7 +1,6 @@
-import behtamBundle1 from "../../../assets/bundles/behtam-basket-20261126-1.webp";
-import behtamBundle2 from "../../../assets/bundles/behtam-basket-20261126-2.webp";
-import behtamBundle3 from "../../../assets/bundles/behtam-basket-20261126-3.webp";
+import behtamBundle from "../../../assets/bundles/behtam-basket-20261208.webp";
 import antifreezePlan from "../../../assets/bundles/petrolex-antifreeze-1kg-plan.webp";
+import semanAntifreezePlan from "../../../assets/bundles/seman-antifreeze-plan.webp";
 import brakePlan from "../../../assets/bundles/seman-brake-plan.webp";
 import aidlubePlan from "../../../assets/bundles/aidlube-sales-plan.webp";
 import womPlan1 from "../../../assets/bundles/wom-oil-sales-plan-1.webp";
@@ -14,6 +13,12 @@ export const PROMOTION_GROUPS = [
     id: "seman",
     brands: ["سمن شیمی", "پترولکس"],
     images: [
+      {
+        src: semanAntifreezePlan,
+        width: 1080,
+        height: 1350,
+        alt: "جدول جشنواره فروش ضدیخ سمن شیمی: خرید نقدی ۴+۱ و چکی ۶+۱ (برای ۲۰ کیلویی کارتنی و برای ۱، ۲ و ۴ کیلویی کیلویی)، با قیمت پایه و قیمت نقدی و چکی هر چهار حجم ۱، ۲، ۴ و ۲۰ کیلویی",
+      },
       {
         src: antifreezePlan,
         width: 1044,
@@ -30,9 +35,7 @@ export const PROMOTION_GROUPS = [
   },
   { id: "lookini", brands: ["لوکینی"], images: [] },
   { id: "behtam", brands: ["بهتام"], images: [
-    { src: behtamBundle1, width: 1419, height: 711, alt: "جدول سبد ترکیبی اول بهتام" },
-    { src: behtamBundle2, width: 1419, height: 714, alt: "جدول سبد ترکیبی دوم بهتام" },
-    { src: behtamBundle3, width: 1419, height: 714, alt: "جدول سبد ترکیبی سوم بهتام" },
+    { src: behtamBundle, width: 1392, height: 1121, alt: "جدول سبد ترکیبی بهتام: هشت قلم روغن موتور بهتام، روغن کمپرسور اکوتراک ۵۰ و کویر ۸۵W90 با تعداد کارتن و قیمت هر قلم؛ امکان نصف کردن سبد، یک کارتن ضدیخ لوکیچ ۲/۵ لیتری اشانتیون و جمع کل سبد ۲۰۵٬۰۹۵٬۰۰۰ تومان" },
   ] },
   {
     id: "aidlube",
