@@ -64,8 +64,14 @@ describe("شرایط فروش ارسالی ایدلوب و وم اویل", () =>
     const [item] = liveCartItems([{ id: "a", orderType: "carton", quantity: 4, paymentType: "check", promotion: { isActive: false } }], [{ id: "a", promotion }]);
     expect(gift(item.promotion, item.quantity)).toEqual({ giftQty: 6, giftUnit: "number" });
     const lines = getPromotionRuleLines(promotion, (key) => key);
-    expect(lines.join(" ")).toContain("common.promotion.paymentTerms");
+    expect(lines.join(" ")).toContain("common.promotion.paymentTermsAidlube");
     expect(lines.join(" ")).toContain("6 common.orderUnit.number");
+  });
+
+  it("شرایط چک ایدلوب جدا است و وم اویل متن عمومی ۱، ۲ و ۳ ماهه را نشان می‌دهد", () => {
+    const lines = getPromotionRuleLines(wom("1L"), (key) => key);
+    expect(lines.join(" ")).toContain("common.promotion.paymentTerms:");
+    expect(lines.join(" ")).not.toContain("paymentTermsAidlube");
   });
 
   it("همه پله‌ها در مرورگر و سرور یکسان محاسبه می‌شوند", () => {

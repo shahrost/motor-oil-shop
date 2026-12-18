@@ -35,6 +35,13 @@ function getGiftQty(promotion, paymentType) {
   return Number((paymentType === "cash" ? promotion?.giftQtyCash : promotion?.giftQtyCheck) || 0);
 }
 
+// شرایط پرداخت هر برند طرح‌دار جدا است: طرح ویژهٔ ایدلوب (۱۴۰۵/۱۰) چک ۱ تا ۴ ماهه، بقیه متن عمومی
+export function getPromotionTermsKey(promotion) {
+  return promotion?.supplierPlan === "aidlube-1405-08"
+    ? "common.promotion.paymentTermsAidlube"
+    : "common.promotion.paymentTerms";
+}
+
 export function getPromotionRuleLines(promotion, t) {
   if (!hasActivePromotion(promotion)) return [];
 
@@ -53,7 +60,7 @@ export function getPromotionRuleLines(promotion, t) {
   const lines = [];
 
   if (promotion.supplierPlan) {
-    lines.push(`${t("common.promotion.paymentTerms")}: ${rule(checkBuy, checkQty)}`);
+    lines.push(`${t(getPromotionTermsKey(promotion))}: ${rule(checkBuy, checkQty)}`);
     const rules = promotion.belowThresholdRulesCheck || [];
     if (rules.length) {
       lines.push(`${t("common.promotion.below")} ${checkBuy} ${cartonLabel}: ${rules.map((step) =>

@@ -5,7 +5,7 @@ import LanguageContext from "../../context/LanguageContext";
 import SelectedVehicleContext from "../../context/SelectedVehicleContext";
 import usePurchaseOptions from "../../hooks/usePurchaseOptions";
 import { getProductNameLabel } from "../../utils/productNameLabel";
-import { hasActivePromotion } from "../../utils/promotionCalc";
+import { getPromotionTermsKey, hasActivePromotion } from "../../utils/promotionCalc";
 import getSupplierPlanImage from "../../utils/supplierPlanImage";
 import CompatibleVehicles from "../common/CompatibleVehicles";
 import DiscountBadge from "../common/DiscountBadge";
@@ -74,7 +74,7 @@ function ProductCard({ product, defaultOrderType }) {
 
       {product.promotion?.supplierPlan && hasActivePromotion(product.promotion) && (
         <p className="mt-1 rounded-lg bg-amber-50 px-2 py-1 text-[11px] font-bold text-amber-800">
-          {t("common.promotion.paymentTerms")} · {t("common.promotion.every")} {product.promotion.buyQtyCheck}{" "}
+          {t(getPromotionTermsKey(product.promotion))} · {t("common.promotion.every")} {product.promotion.buyQtyCheck}{" "}
           {t("common.orderUnit.carton")}، {product.promotion.giftQtyCheck} {t("common.orderUnit.carton")} {t("common.promotion.gift")}
         </p>
       )}
